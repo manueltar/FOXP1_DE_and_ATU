@@ -27,3 +27,7 @@ $ bash ~/Scripts/Wraper_scripts/198_HPC_DTU.sh /group/soranzo/manuel.tardaguila/
 # 7. DTU graphs
 
 ---> Jupyter notebook: DTU_graphs.ipynb
+
+#8. Figure
+
+---> Jupyter notebook: Figure_reviewer_2_rs35592432.ipynb
